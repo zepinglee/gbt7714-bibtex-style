@@ -52,7 +52,7 @@ Completed box being shipped out [1]
 ....\glue(\parskip) 0.0
 ....\glue(\parskip) 0.0
 ....\glue(\baselineskip) 4.32721
-....\hbox(7.5+2.49998)x329.44, glue set - 0.70174, shifted 15.56
+....\hbox(7.5+2.49998)x329.44, glue set - 0.58568, shifted 15.56
 .....\hbox(7.5+2.49998)x0.0
 ......\glue 0.0
 ......\glue -10.56
@@ -81,9 +81,9 @@ Completed box being shipped out [1]
 .....\glue 3.33 plus 1.665 minus 1.11
 .....\TU/lmr/m/n/10 A
 .....\penalty 10000
-.....\TU/FandolSong-Regular(0)/m/n/10 ，
-.....\rule(0.0+0.0)x-6.92
-.....\glue 6.92 minus 5.0
+.....\TU/YinshuiSong-Regular.ttf(0)/m/n/10 ，
+.....\rule(0.0+0.0)x-7.73
+.....\glue 7.73 minus 6.94
 .....\TU/lmr/m/n/10 Burneson
 .....\glue 3.33 plus 1.665 minus 1.11
 .....\TU/lmr/m/n/10 E
@@ -102,9 +102,9 @@ Completed box being shipped out [1]
 .....\glue 3.33 plus 1.665 minus 1.11
 .....\TU/lmr/m/n/10 standards
 .....\penalty 10000
-.....\TU/FandolSong-Regular(0)/m/n/10 ，
-.....\rule(0.0+0.0)x-6.92
-.....\glue 6.92 minus 5.0
+.....\TU/YinshuiSong-Regular.ttf(0)/m/n/10 ，
+.....\rule(0.0+0.0)x-7.73
+.....\glue 7.73 minus 6.94
 .....\TU/lmr/m/n/10 regulations
 .....\glue(\rightskip) 0.0
 ....\penalty 20000
@@ -143,9 +143,9 @@ Completed box being shipped out [1]
 ....\hbox(7.05+2.05998)x329.44, glue set 0.37952, shifted 15.56
 .....\TU/lmr/m/n/10 treatment
 .....\penalty 10000
-.....\TU/FandolSong-Regular(0)/m/n/10 ：
-.....\rule(0.0+0.0)x-6.97
-.....\glue 6.97 minus 5.0
+.....\TU/YinshuiSong-Regular.ttf(0)/m/n/10 ：
+.....\rule(0.0+0.0)x-7.06
+.....\glue 7.06 minus 5.36
 .....\TU/lmr/m/n/10 a
 .....\glue 3.33 plus 1.665 minus 1.11
 .....\TU/lmr/m/n/10 handbook
@@ -166,9 +166,9 @@ Completed box being shipped out [1]
 .....\glue 3.33 plus 1.665 minus 1.11
 .....\TU/lmr/m/n/10 York
 .....\penalty 10000
-.....\TU/FandolSong-Regular(0)/m/n/10 ：
-.....\rule(0.0+0.0)x-6.97
-.....\glue 6.97 minus 5.0
+.....\TU/YinshuiSong-Regular.ttf(0)/m/n/10 ：
+.....\rule(0.0+0.0)x-7.06
+.....\glue 7.06 minus 5.36
 .....\TU/lmr/m/n/10 McGraw-
 .....\discretionary
 .....\glue(\rightskip) 0.0
@@ -177,14 +177,14 @@ Completed box being shipped out [1]
 ....\hbox(7.5+2.5)x329.44, glue set 16.22003fil, shifted 15.56
 .....\TU/lmr/m/n/10 Hill
 .....\penalty 10000
-.....\TU/FandolSong-Regular(0)/m/n/10 ，
-.....\rule(0.0+0.0)x-6.92
-.....\glue 6.92 minus 5.0
+.....\TU/YinshuiSong-Regular.ttf(0)/m/n/10 ，
+.....\rule(0.0+0.0)x-7.73
+.....\glue 7.73 minus 6.94
 .....\TU/lmr/m/n/10 2011
 .....\penalty 10000
-.....\TU/FandolSong-Regular(0)/m/n/10 ：
-.....\rule(0.0+0.0)x-6.97
-.....\glue 6.97 minus 5.0
+.....\TU/YinshuiSong-Regular.ttf(0)/m/n/10 ：
+.....\rule(0.0+0.0)x-7.06
+.....\glue 7.06 minus 5.36
 .....\TU/lmr/m/n/10 1.1-1.36.
 .....\glue 3.33 plus 1.665 minus 1.11
 .....\glue 1.1 plus 3.30002 minus 0.70007
@@ -345,8 +345,8 @@ Completed box being shipped out [1]
 ....\glue 8.0 plus 4.0 minus 2.0
 ....\glue(\parskip) 0.0
 ....\glue(\parskip) 0.0
-....\glue(\baselineskip) 1.69
-....\hbox(7.81+2.49998)x329.44, glue set 0.01149, shifted 15.56
+....\glue(\baselineskip) 1.0
+....\hbox(8.5+2.49998)x329.44, glue set 0.01149, shifted 15.56
 .....\hbox(7.5+2.49998)x0.0
 ......\glue 0.0
 ......\glue -10.56
@@ -366,118 +366,118 @@ Completed box being shipped out [1]
 .......\glue 0.0 plus 1.0fill
 ......\glue 5.0
 .....\penalty 0
-.....\TU/FandolSong-Regular(0)/m/n/10 徐
+.....\TU/YinshuiSong-Regular.ttf(0)/m/n/10 徐
 .....\glue 0.0 plus 0.46875
-.....\TU/FandolSong-Regular(0)/m/n/10 建
+.....\TU/YinshuiSong-Regular.ttf(0)/m/n/10 建
 .....\glue 0.0 plus 0.46875
-.....\TU/FandolSong-Regular(0)/m/n/10 委
+.....\TU/YinshuiSong-Regular.ttf(0)/m/n/10 委
 .....\TU/lmr/m/n/10 .
 .....\glue 3.33 plus 1.665 minus 1.11
 .....\glue 1.1 plus 3.30002 minus 0.70007
-.....\TU/FandolSong-Regular(0)/m/n/10 历
+.....\TU/YinshuiSong-Regular.ttf(0)/m/n/10 历
 .....\glue 0.0 plus 0.46875
-.....\TU/FandolSong-Regular(0)/m/n/10 史
+.....\TU/YinshuiSong-Regular.ttf(0)/m/n/10 史
 .....\glue 0.0 plus 0.46875
-.....\TU/FandolSong-Regular(0)/m/n/10 的
+.....\TU/YinshuiSong-Regular.ttf(0)/m/n/10 的
 .....\glue 0.0 plus 0.46875
-.....\TU/FandolSong-Regular(0)/m/n/10 起
+.....\TU/YinshuiSong-Regular.ttf(0)/m/n/10 起
 .....\glue 0.0 plus 0.46875
-.....\TU/FandolSong-Regular(0)/m/n/10 点
+.....\TU/YinshuiSong-Regular.ttf(0)/m/n/10 点
 .....\penalty 10000
-.....\TU/FandolSong-Regular(0)/m/n/10 ：
+.....\TU/YinshuiSong-Regular.ttf(0)/m/n/10 ：
 .....\penalty 10000
-.....\glue -5.0 plus 5.0 minus 5.45
-.....\TU/FandolSong-Regular(0)/m/n/10 《史
+.....\glue -5.0 plus 5.0 minus 5.59
+.....\TU/YinshuiSong-Regular.ttf(0)/m/n/10 《史
 .....\glue 0.0 plus 0.46875
-.....\TU/FandolSong-Regular(0)/m/n/10 记
+.....\TU/YinshuiSong-Regular.ttf(0)/m/n/10 记
 .....\penalty 10000
-.....\TU/FandolSong-Regular(0)/m/n/10 》
-.....\rule(0.0+0.0)x-5.46
-.....\glue 5.46 minus 5.0
+.....\TU/YinshuiSong-Regular.ttf(0)/m/n/10 》
+.....\rule(0.0+0.0)x-5.23
+.....\glue 5.23 minus 4.84999
 .....\glue 0.0 plus 0.46875
-.....\TU/FandolSong-Regular(0)/m/n/10 中
+.....\TU/YinshuiSong-Regular.ttf(0)/m/n/10 中
 .....\glue 0.0 plus 0.46875
-.....\TU/FandolSong-Regular(0)/m/n/10 的
+.....\TU/YinshuiSong-Regular.ttf(0)/m/n/10 的
 .....\glue 0.0 plus 0.46875
-.....\TU/FandolSong-Regular(0)/m/n/10 时
+.....\TU/YinshuiSong-Regular.ttf(0)/m/n/10 时
 .....\glue 0.0 plus 0.46875
-.....\TU/FandolSong-Regular(0)/m/n/10 间
+.....\TU/YinshuiSong-Regular.ttf(0)/m/n/10 间
 .....\glue 0.0 plus 0.46875
-.....\TU/FandolSong-Regular(0)/m/n/10 设
+.....\TU/YinshuiSong-Regular.ttf(0)/m/n/10 设
 .....\glue 0.0 plus 0.46875
-.....\TU/FandolSong-Regular(0)/m/n/10 置
+.....\TU/YinshuiSong-Regular.ttf(0)/m/n/10 置
 .....\glue 0.0 plus 0.46875
-.....\TU/FandolSong-Regular(0)/m/n/10 及
+.....\TU/YinshuiSong-Regular.ttf(0)/m/n/10 及
 .....\glue 0.0 plus 0.46875
-.....\TU/FandolSong-Regular(0)/m/n/10 其
+.....\TU/YinshuiSong-Regular.ttf(0)/m/n/10 其
 .....\glue 0.0 plus 0.46875
-.....\TU/FandolSong-Regular(0)/m/n/10 意
+.....\TU/YinshuiSong-Regular.ttf(0)/m/n/10 意
 .....\glue 0.0 plus 0.46875
-.....\TU/FandolSong-Regular(0)/m/n/10 义
+.....\TU/YinshuiSong-Regular.ttf(0)/m/n/10 义
 .....\kern -0.00017
 .....\kern 0.00017
 .....\penalty 0
 .....\TU/lmr/m/n/10 [J/OL].
 .....\glue 3.33 plus 1.665 minus 1.11
 .....\glue 1.1 plus 3.30002 minus 0.70007
-.....\TU/FandolSong-Regular(0)/m/n/10 北
+.....\TU/YinshuiSong-Regular.ttf(0)/m/n/10 北
 .....\glue 0.0 plus 0.46875
-.....\TU/FandolSong-Regular(0)/m/n/10 京
+.....\TU/YinshuiSong-Regular.ttf(0)/m/n/10 京
 .....\glue 0.0 plus 0.46875
-.....\TU/FandolSong-Regular(0)/m/n/10 大
+.....\TU/YinshuiSong-Regular.ttf(0)/m/n/10 大
 .....\glue 0.0 plus 0.46875
-.....\TU/FandolSong-Regular(0)/m/n/10 学
+.....\TU/YinshuiSong-Regular.ttf(0)/m/n/10 学
 .....\glue 0.0 plus 0.46875
-.....\TU/FandolSong-Regular(0)/m/n/10 学
+.....\TU/YinshuiSong-Regular.ttf(0)/m/n/10 学
 .....\glue 0.0 plus 0.46875
-.....\TU/FandolSong-Regular(0)/m/n/10 报
+.....\TU/YinshuiSong-Regular.ttf(0)/m/n/10 报
 .....\glue(\rightskip) 0.0
 ....\penalty 10150
-....\glue(\baselineskip) 1.50002
-....\hbox(8.0+2.5)x329.44, glue set - 0.2111, shifted 15.56
-.....\rule(0.0+0.0)x-6.34
-.....\TU/FandolSong-Regular(0)/m/n/10 （哲
+....\glue(\baselineskip) 1.02002
+....\hbox(8.48+2.5)x329.44, glue set - 0.16695, shifted 15.56
+.....\rule(0.0+0.0)x-6.51
+.....\TU/YinshuiSong-Regular.ttf(0)/m/n/10 （哲
 .....\glue 0.0 plus 0.46875
-.....\TU/FandolSong-Regular(0)/m/n/10 学
+.....\TU/YinshuiSong-Regular.ttf(0)/m/n/10 学
 .....\glue 0.0 plus 0.46875
-.....\TU/FandolSong-Regular(0)/m/n/10 社
+.....\TU/YinshuiSong-Regular.ttf(0)/m/n/10 社
 .....\glue 0.0 plus 0.46875
-.....\TU/FandolSong-Regular(0)/m/n/10 会
+.....\TU/YinshuiSong-Regular.ttf(0)/m/n/10 会
 .....\glue 0.0 plus 0.46875
-.....\TU/FandolSong-Regular(0)/m/n/10 科
+.....\TU/YinshuiSong-Regular.ttf(0)/m/n/10 科
 .....\glue 0.0 plus 0.46875
-.....\TU/FandolSong-Regular(0)/m/n/10 学
+.....\TU/YinshuiSong-Regular.ttf(0)/m/n/10 学
 .....\glue 0.0 plus 0.46875
-.....\TU/FandolSong-Regular(0)/m/n/10 版
+.....\TU/YinshuiSong-Regular.ttf(0)/m/n/10 版
 .....\penalty 10000
-.....\TU/FandolSong-Regular(0)/m/n/10 ）
+.....\TU/YinshuiSong-Regular.ttf(0)/m/n/10 ）
 .....\penalty 10000
-.....\glue -5.0 plus 5.0 minus 1.34
-.....\TU/FandolSong-Regular(0)/m/n/10 ，
-.....\rule(0.0+0.0)x-6.92
-.....\glue 6.92 minus 5.0
+.....\glue -5.0 plus 5.0 minus 1.51
+.....\TU/YinshuiSong-Regular.ttf(0)/m/n/10 ，
+.....\rule(0.0+0.0)x-7.73
+.....\glue 7.73 minus 6.94
 .....\TU/lmr/m/n/10 2025
 .....\penalty 10000
-.....\TU/FandolSong-Regular(0)/m/n/10 ，
-.....\rule(0.0+0.0)x-6.92
-.....\glue 6.92 minus 5.0
+.....\TU/YinshuiSong-Regular.ttf(0)/m/n/10 ，
+.....\rule(0.0+0.0)x-7.73
+.....\glue 7.73 minus 6.94
 .....\TU/lmr/m/n/10 62
 .....\kern -0.0002
 .....\kern 0.0002
 .....\penalty 0
-.....\glue 6.34 minus 5.0
-.....\rule(0.0+0.0)x-6.34
-.....\TU/FandolSong-Regular(0)/m/n/10 （
+.....\glue 6.51 minus 5.87999
+.....\rule(0.0+0.0)x-6.51
+.....\TU/YinshuiSong-Regular.ttf(0)/m/n/10 （
 .....\penalty 10000
 .....\glue 0.0
 .....\TU/lmr/m/n/10 2
 .....\penalty 10000
-.....\TU/FandolSong-Regular(0)/m/n/10 ）
+.....\TU/YinshuiSong-Regular.ttf(0)/m/n/10 ）
 .....\penalty 10000
-.....\glue -5.0 plus 5.0 minus 1.34
-.....\TU/FandolSong-Regular(0)/m/n/10 ：
-.....\rule(0.0+0.0)x-6.97
-.....\glue 6.97 minus 5.0
+.....\glue -5.0 plus 5.0 minus 1.51
+.....\TU/YinshuiSong-Regular.ttf(0)/m/n/10 ：
+.....\rule(0.0+0.0)x-7.06
+.....\glue 7.06 minus 5.36
 .....\TU/lmr/m/n/10 117-127.
 .....\glue 3.33 plus 1.665 minus 1.11
 .....\glue 1.1 plus 3.30002 minus 0.70007
@@ -1452,7 +1452,7 @@ Completed box being shipped out [1]
 ....\glue(\parskip) 0.0
 ....\glue(\parskip) 0.0
 ....\glue(\baselineskip) 2.44
-....\hbox(7.5+2.49998)x329.44, glue set - 0.02153, shifted 15.56
+....\hbox(7.5+2.49998)x329.44, glue set - 0.01881, shifted 15.56
 .....\hbox(7.5+2.49998)x0.0
 ......\glue 0.0
 ......\glue -10.56
@@ -1476,9 +1476,9 @@ Completed box being shipped out [1]
 .....\glue 3.33 plus 1.665 minus 1.11
 .....\TU/lmr/m/n/10 M
 .....\penalty 10000
-.....\TU/FandolSong-Regular(0)/m/n/10 ，
-.....\rule(0.0+0.0)x-6.92
-.....\glue 6.92 minus 5.0
+.....\TU/YinshuiSong-Regular.ttf(0)/m/n/10 ，
+.....\rule(0.0+0.0)x-7.73
+.....\glue 7.73 minus 6.94
 .....\TU/lmr/m/n/10 Miyazaki
 .....\glue 3.33 plus 1.665 minus 1.11
 .....\TU/lmr/m/n/10 K.
@@ -1496,7 +1496,7 @@ Completed box being shipped out [1]
 .....\glue(\rightskip) 0.0
 ....\penalty 10150
 ....\glue(\baselineskip) 2.45001
-....\hbox(7.05+2.05998)x329.44, glue set - 0.45392, shifted 15.56
+....\hbox(7.05+2.05998)x329.44, glue set - 0.37654, shifted 15.56
 .....\TU/lmr/m/n/10 of
 .....\glue 3.33 plus 1.665 minus 1.11
 .....\TU/lmr/m/n/10 the
@@ -1516,40 +1516,40 @@ Completed box being shipped out [1]
 .....\kern -0.0002
 .....\kern 0.0002
 .....\penalty 10000
-.....\TU/FandolSong-Regular(0)/m/n/10 ，
-.....\rule(0.0+0.0)x-6.92
-.....\kern 0.00043
-.....\kern -0.00043
+.....\TU/YinshuiSong-Regular.ttf(0)/m/n/10 ，
+.....\rule(0.0+0.0)x-7.73
+.....\kern 0.00047
+.....\kern -0.00047
 .....\kern -0.99628
 .....\kern 0.99628
-.....\glue 6.92 minus 5.0
+.....\glue 7.73 minus 6.94
 .....\TU/lmr/m/n/10 Yatsushiro
 .....\glue 3.33 plus 1.665 minus 1.11
 .....\TU/lmr/m/n/10 City
 .....\kern -0.0002
 .....\kern 0.0002
 .....\penalty 10000
-.....\TU/FandolSong-Regular(0)/m/n/10 ，
-.....\rule(0.0+0.0)x-6.92
-.....\kern 0.00043
-.....\kern -0.00043
+.....\TU/YinshuiSong-Regular.ttf(0)/m/n/10 ，
+.....\rule(0.0+0.0)x-7.73
+.....\kern 0.00047
+.....\kern -0.00047
 .....\kern -0.99628
 .....\kern 0.99628
-.....\glue 6.92 minus 5.0
+.....\glue 7.73 minus 6.94
 .....\TU/lmr/m/n/10 Kumamoto
 .....\glue 3.33 plus 1.665 minus 1.11
 .....\TU/lmr/m/n/10 Pre-
 .....\glue(\rightskip) 0.0
 ....\penalty 10100
 ....\glue(\baselineskip) 2.44002
-....\hbox(7.5+2.49998)x329.44, glue set - 0.70122, shifted 15.56
+....\hbox(7.5+2.49998)x329.44, glue set - 0.55072, shifted 15.56
 .....\TU/lmr/m/n/10 fecture
 .....\kern -0.0002
 .....\kern 0.0002
 .....\penalty 10000
-.....\TU/FandolSong-Regular(0)/m/n/10 ，
-.....\rule(0.0+0.0)x-6.92
-.....\glue 6.92 minus 5.0
+.....\TU/YinshuiSong-Regular.ttf(0)/m/n/10 ，
+.....\rule(0.0+0.0)x-7.73
+.....\glue 7.73 minus 6.94
 .....\TU/lmr/m/n/10 central
 .....\glue 3.33 plus 1.665 minus 1.11
 .....\TU/lmr/m/n/10 Kyushu
@@ -1575,34 +1575,34 @@ Completed box being shipped out [1]
 .....\kern -0.0002
 .....\kern 0.0002
 .....\penalty 10000
-.....\TU/FandolSong-Regular(0)/m/n/10 ，
-.....\rule(0.0+0.0)x-6.92
-.....\glue 6.92 minus 5.0
+.....\TU/YinshuiSong-Regular.ttf(0)/m/n/10 ，
+.....\rule(0.0+0.0)x-7.73
+.....\glue 7.73 minus 6.94
 .....\TU/lmr/m/n/10 2006
 .....\penalty 10000
-.....\TU/FandolSong-Regular(0)/m/n/10 ，
-.....\rule(0.0+0.0)x-6.92
+.....\TU/YinshuiSong-Regular.ttf(0)/m/n/10 ，
+.....\rule(0.0+0.0)x-7.73
 .....\glue(\rightskip) 0.0
 ....\penalty 20000
-....\glue(\baselineskip) 1.50002
-....\hbox(8.0+2.49998)x329.44, glue set 243.33fil, shifted 15.56
+....\glue(\baselineskip) 1.02002
+....\hbox(8.48+2.49998)x329.44, glue set 243.33fil, shifted 15.56
 .....\TU/lmr/m/n/10 57
 .....\kern -0.0002
 .....\kern 0.0002
 .....\penalty 0
-.....\glue 6.34 minus 5.0
-.....\rule(0.0+0.0)x-6.34
-.....\TU/FandolSong-Regular(0)/m/n/10 （
+.....\glue 6.51 minus 5.87999
+.....\rule(0.0+0.0)x-6.51
+.....\TU/YinshuiSong-Regular.ttf(0)/m/n/10 （
 .....\penalty 10000
 .....\glue 0.0
 .....\TU/lmr/m/n/10 5/6
 .....\penalty 10000
-.....\TU/FandolSong-Regular(0)/m/n/10 ）
+.....\TU/YinshuiSong-Regular.ttf(0)/m/n/10 ）
 .....\penalty 10000
-.....\glue -5.0 plus 5.0 minus 1.34
-.....\TU/FandolSong-Regular(0)/m/n/10 ：
-.....\rule(0.0+0.0)x-6.97
-.....\glue 6.97 minus 5.0
+.....\glue -5.0 plus 5.0 minus 1.51
+.....\TU/YinshuiSong-Regular.ttf(0)/m/n/10 ：
+.....\rule(0.0+0.0)x-7.06
+.....\glue 7.06 minus 5.36
 .....\TU/lmr/m/n/10 169-176.
 .....\penalty 10000
 .....\glue(\parfillskip) 0.0 plus 1.0fil
@@ -1645,16 +1645,16 @@ Completed box being shipped out [1]
 .....\glue 3.33 plus 1.665 minus 1.11
 .....\TU/lmr/m/n/10 d
 .....\penalty 10000
-.....\TU/FandolSong-Regular(0)/m/n/10 ，
-.....\rule(0.0+0.0)x-6.92
-.....\glue 6.92 minus 5.0
+.....\TU/YinshuiSong-Regular.ttf(0)/m/n/10 ，
+.....\rule(0.0+0.0)x-7.73
+.....\glue 7.73 minus 6.94
 .....\TU/lmr/m/n/10 Muller
 .....\glue 3.33 plus 1.665 minus 1.11
 .....\TU/lmr/m/n/10 M
 .....\penalty 10000
-.....\TU/FandolSong-Regular(0)/m/n/10 ，
-.....\rule(0.0+0.0)x-6.92
-.....\glue 6.92 minus 5.0
+.....\TU/YinshuiSong-Regular.ttf(0)/m/n/10 ，
+.....\rule(0.0+0.0)x-7.73
+.....\glue 7.73 minus 6.94
 .....\TU/lmr/m/n/10 Vincken
 .....\glue 3.33 plus 1.665 minus 1.11
 .....\TU/lmr/m/n/10 K
@@ -1664,9 +1664,9 @@ Completed box being shipped out [1]
 .....\glue 3.33 plus 1.665 minus 1.11
 .....\TU/lmr/m/n/10 L
 .....\penalty 10000
-.....\TU/FandolSong-Regular(0)/m/n/10 ，
-.....\rule(0.0+0.0)x-6.92
-.....\glue 6.92 minus 5.0
+.....\TU/YinshuiSong-Regular.ttf(0)/m/n/10 ，
+.....\rule(0.0+0.0)x-7.73
+.....\glue 7.73 minus 6.94
 .....\TU/lmr/m/n/10 et
 .....\kern -0.0002
 .....\kern 0.0002
@@ -1715,9 +1715,9 @@ Completed box being shipped out [1]
 .....\glue 3.33 plus 1.665 minus 1.11
 .....\TU/lmr/m/n/10 disease
 .....\penalty 10000
-.....\TU/FandolSong-Regular(0)/m/n/10 ：
-.....\rule(0.0+0.0)x-6.97
-.....\glue 6.97 minus 5.0
+.....\TU/YinshuiSong-Regular.ttf(0)/m/n/10 ：
+.....\rule(0.0+0.0)x-7.06
+.....\glue 7.06 minus 5.36
 .....\TU/lmr/m/n/10 the
 .....\glue 3.33 plus 1.665 minus 1.11
 .....\TU/lmr/m/n/10 SMART-MR
@@ -1737,34 +1737,34 @@ Completed box being shipped out [1]
 .....\glue 3.33 plus 1.665 minus 1.11
 .....\TU/lmr/m/n/10 Sci
 .....\penalty 10000
-.....\TU/FandolSong-Regular(0)/m/n/10 ，
-.....\rule(0.0+0.0)x-6.92
-.....\glue 6.92 minus 5.0
+.....\TU/YinshuiSong-Regular.ttf(0)/m/n/10 ，
+.....\rule(0.0+0.0)x-7.73
+.....\glue 7.73 minus 6.94
 .....\TU/lmr/m/n/10 2014
 .....\penalty 10000
-.....\TU/FandolSong-Regular(0)/m/n/10 ，
-.....\rule(0.0+0.0)x-6.92
-.....\glue 6.92 minus 5.0
+.....\TU/YinshuiSong-Regular.ttf(0)/m/n/10 ，
+.....\rule(0.0+0.0)x-7.73
+.....\glue 7.73 minus 6.94
 .....\TU/lmr/m/n/10 337
 .....\kern -0.0002
 .....\kern 0.0002
 .....\penalty 0
 .....\glue(\rightskip) 0.0
 ....\penalty 10000
-....\glue(\baselineskip) 1.50002
-....\hbox(8.0+2.5)x329.44, glue set 0.43828, shifted 15.56
-.....\rule(0.0+0.0)x-6.34
-.....\TU/FandolSong-Regular(0)/m/n/10 （
+....\glue(\baselineskip) 1.02002
+....\hbox(8.48+2.5)x329.44, glue set 0.44254, shifted 15.56
+.....\rule(0.0+0.0)x-6.51
+.....\TU/YinshuiSong-Regular.ttf(0)/m/n/10 （
 .....\penalty 10000
 .....\glue 0.0
 .....\TU/lmr/m/n/10 1/2
 .....\penalty 10000
-.....\TU/FandolSong-Regular(0)/m/n/10 ）
+.....\TU/YinshuiSong-Regular.ttf(0)/m/n/10 ）
 .....\penalty 10000
-.....\glue -5.0 plus 5.0 minus 1.34
-.....\TU/FandolSong-Regular(0)/m/n/10 ：
-.....\rule(0.0+0.0)x-6.97
-.....\glue 6.97 minus 5.0
+.....\glue -5.0 plus 5.0 minus 1.51
+.....\TU/YinshuiSong-Regular.ttf(0)/m/n/10 ：
+.....\rule(0.0+0.0)x-7.06
+.....\glue 7.06 minus 5.36
 .....\TU/lmr/m/n/10 112-118.
 .....\glue 3.33 plus 1.665 minus 1.11
 .....\glue 1.1 plus 3.30002 minus 0.70007
@@ -2043,9 +2043,9 @@ Completed box being shipped out [1]
 .....\glue 3.33 plus 1.665 minus 1.11
 .....\TU/lmr/m/n/10 computers
 .....\penalty 10000
-.....\TU/FandolSong-Regular(0)/m/n/10 ：
-.....\rule(0.0+0.0)x-6.97
-.....\glue 6.97 minus 5.0
+.....\TU/YinshuiSong-Regular.ttf(0)/m/n/10 ：
+.....\rule(0.0+0.0)x-7.06
+.....\glue 7.06 minus 5.36
 .....\TU/lmr/m/n/10 proceedings
 .....\glue 3.33 plus 1.665 minus 1.11
 .....\TU/lmr/m/n/10 of
@@ -2096,44 +2096,44 @@ Completed box being shipped out [1]
 .....\kern -0.0002
 .....\kern 0.0002
 .....\penalty 10000
-.....\TU/FandolSong-Regular(0)/m/n/10 ，
-.....\rule(0.0+0.0)x-6.92
-.....\kern 0.00043
-.....\kern -0.00043
+.....\TU/YinshuiSong-Regular.ttf(0)/m/n/10 ，
+.....\rule(0.0+0.0)x-7.73
+.....\kern 0.00047
+.....\kern -0.00047
 .....\kern -0.99628
 .....\kern 0.99628
-.....\glue 6.92 minus 5.0
+.....\glue 7.73 minus 6.94
 .....\TU/lmr/m/n/10 Moscow
 .....\kern -0.0002
 .....\kern 0.0002
 .....\penalty 10000
-.....\TU/FandolSong-Regular(0)/m/n/10 ，
-.....\rule(0.0+0.0)x-6.92
-.....\kern 0.00043
-.....\kern -0.00043
+.....\TU/YinshuiSong-Regular.ttf(0)/m/n/10 ，
+.....\rule(0.0+0.0)x-7.73
+.....\kern 0.00047
+.....\kern -0.00047
 .....\kern -0.99628
 .....\kern 0.99628
-.....\glue 6.92 minus 5.0
+.....\glue 7.73 minus 6.94
 .....\TU/lmr/m/n/10 Russia
 .....\kern -0.0002
 .....\kern 0.0002
 .....\penalty 10000
-.....\TU/FandolSong-Regular(0)/m/n/10 ，
-.....\rule(0.0+0.0)x-6.92
-.....\kern 0.00043
-.....\kern -0.00043
+.....\TU/YinshuiSong-Regular.ttf(0)/m/n/10 ，
+.....\rule(0.0+0.0)x-7.73
+.....\kern 0.00047
+.....\kern -0.00047
 .....\kern -0.99628
 .....\kern 0.99628
-.....\glue 6.92 minus 5.0
+.....\glue 7.73 minus 6.94
 .....\TU/lmr/m/n/10 February
 .....\kern -0.0002
 .....\kern 0.0002
 .....\glue 3.33 plus 1.665 minus 1.11
 .....\TU/lmr/m/n/10 1-4
 .....\penalty 10000
-.....\TU/FandolSong-Regular(0)/m/n/10 ，
-.....\rule(0.0+0.0)x-6.92
-.....\glue 6.92 minus 5.0
+.....\TU/YinshuiSong-Regular.ttf(0)/m/n/10 ，
+.....\rule(0.0+0.0)x-7.73
+.....\glue 7.73 minus 6.94
 .....\TU/lmr/m/n/10 2000
 .....\kern -0.0002
 .....\kern 0.0002
@@ -2142,21 +2142,21 @@ Completed box being shipped out [1]
 .....\glue(\rightskip) 0.0
 ....\penalty 20000
 ....\glue(\baselineskip) 2.34001
-....\hbox(7.16+1.92998)x329.44, glue set 174.42fil, shifted 15.56
+....\hbox(7.16+1.94998)x329.44, glue set 174.42fil, shifted 15.56
 .....\TU/lmr/m/n/10 Rotterdam
 .....\penalty 10000
-.....\TU/FandolSong-Regular(0)/m/n/10 ：
-.....\rule(0.0+0.0)x-6.97
-.....\glue 6.97 minus 5.0
+.....\TU/YinshuiSong-Regular.ttf(0)/m/n/10 ：
+.....\rule(0.0+0.0)x-7.06
+.....\glue 7.06 minus 5.36
 .....\TU/lmr/m/n/10 A.
 .....\glue 3.33 plus 1.665 minus 1.11
 .....\TU/lmr/m/n/10 A.
 .....\glue 3.33 plus 1.665 minus 1.11
 .....\TU/lmr/m/n/10 Balkema
 .....\penalty 10000
-.....\TU/FandolSong-Regular(0)/m/n/10 ，
-.....\rule(0.0+0.0)x-6.92
-.....\glue 6.92 minus 5.0
+.....\TU/YinshuiSong-Regular.ttf(0)/m/n/10 ，
+.....\rule(0.0+0.0)x-7.73
+.....\glue 7.73 minus 6.94
 .....\TU/lmr/m/n/10 2000.
 .....\penalty 10000
 .....\glue(\parfillskip) 0.0 plus 1.0fil
@@ -2165,7 +2165,7 @@ Completed box being shipped out [1]
 ....\glue 8.0 plus 4.0 minus 2.0
 ....\glue(\parskip) 0.0
 ....\glue(\parskip) 0.0
-....\glue(\baselineskip) 2.57002
+....\glue(\baselineskip) 2.55002
 ....\hbox(7.5+2.49998)x329.44, glue set 1.33635, shifted 15.56
 .....\hbox(7.5+2.49998)x0.0
 ......\glue 0.0
@@ -2239,13 +2239,13 @@ Completed box being shipped out [1]
 .....\kern -0.0002
 .....\kern 0.0002
 .....\penalty 10000
-.....\TU/FandolSong-Regular(0)/m/n/10 ，
-.....\rule(0.0+0.0)x-6.92
-.....\kern 0.00043
-.....\kern -0.00043
+.....\TU/YinshuiSong-Regular.ttf(0)/m/n/10 ，
+.....\rule(0.0+0.0)x-7.73
+.....\kern 0.00047
+.....\kern -0.00047
 .....\kern -0.99628
 .....\kern 0.99628
-.....\glue 6.92 minus 5.0
+.....\glue 7.73 minus 6.94
 .....\TU/lmr/m/n/10 August
 .....\kern -0.0002
 .....\kern 0.0
@@ -2255,18 +2255,18 @@ Completed box being shipped out [1]
 ....\hbox(7.16+2.05998)x329.44, glue set 0.39038, shifted 15.56
 .....\TU/lmr/m/n/10 23-25
 .....\penalty 10000
-.....\TU/FandolSong-Regular(0)/m/n/10 ，
-.....\rule(0.0+0.0)x-6.92
-.....\glue 6.92 minus 5.0
+.....\TU/YinshuiSong-Regular.ttf(0)/m/n/10 ，
+.....\rule(0.0+0.0)x-7.73
+.....\glue 7.73 minus 6.94
 .....\TU/lmr/m/n/10 1971
 .....\penalty 10000
-.....\TU/FandolSong-Regular(0)/m/n/10 ，
-.....\rule(0.0+0.0)x-6.92
-.....\kern 0.00043
-.....\kern -0.00043
+.....\TU/YinshuiSong-Regular.ttf(0)/m/n/10 ，
+.....\rule(0.0+0.0)x-7.73
+.....\kern 0.00047
+.....\kern -0.00047
 .....\kern -0.99628
 .....\kern 0.99628
-.....\glue 6.92 minus 5.0
+.....\glue 7.73 minus 6.94
 .....\TU/lmr/m/n/10 University
 .....\glue 3.33 plus 1.665 minus 1.11
 .....\TU/lmr/m/n/10 of
@@ -2277,20 +2277,20 @@ Completed box being shipped out [1]
 .....\kern -0.0002
 .....\kern 0.0002
 .....\penalty 10000
-.....\TU/FandolSong-Regular(0)/m/n/10 ，
-.....\rule(0.0+0.0)x-6.92
-.....\kern 0.00043
-.....\kern -0.00043
+.....\TU/YinshuiSong-Regular.ttf(0)/m/n/10 ，
+.....\rule(0.0+0.0)x-7.73
+.....\kern 0.00047
+.....\kern -0.00047
 .....\kern -0.99628
 .....\kern 0.99628
-.....\glue 6.92 minus 5.0
+.....\glue 7.73 minus 6.94
 .....\TU/lmr/m/n/10 Los
 .....\glue 3.33 plus 1.665 minus 1.11
 .....\TU/lmr/m/n/10 Angeles
 .....\penalty 10000
-.....\TU/FandolSong-Regular(0)/m/n/10 ，
-.....\rule(0.0+0.0)x-6.92
-.....\glue 6.92 minus 5.0
+.....\TU/YinshuiSong-Regular.ttf(0)/m/n/10 ，
+.....\rule(0.0+0.0)x-7.73
+.....\glue 7.73 minus 6.94
 .....\TU/lmr/m/n/10 California
 .....\kern -0.0002
 .....\kern 0.0002
@@ -2298,24 +2298,24 @@ Completed box being shipped out [1]
 .....\glue(\rightskip) 0.0
 ....\penalty 20000
 ....\glue(\baselineskip) 2.78001
-....\hbox(7.16+1.92998)x329.44, glue set 180.93fil, shifted 15.56
+....\hbox(7.16+1.94998)x329.44, glue set 180.93fil, shifted 15.56
 .....\TU/lmr/m/n/10 New
 .....\glue 3.33 plus 1.665 minus 1.11
 .....\TU/lmr/m/n/10 York
 .....\penalty 10000
-.....\TU/FandolSong-Regular(0)/m/n/10 ：
-.....\rule(0.0+0.0)x-6.97
-.....\glue 6.97 minus 5.0
+.....\TU/YinshuiSong-Regular.ttf(0)/m/n/10 ：
+.....\rule(0.0+0.0)x-7.06
+.....\glue 7.06 minus 5.36
 .....\TU/lmr/m/n/10 ASME
 .....\penalty 10000
-.....\TU/FandolSong-Regular(0)/m/n/10 ，
-.....\rule(0.0+0.0)x-6.92
-.....\glue 6.92 minus 5.0
+.....\TU/YinshuiSong-Regular.ttf(0)/m/n/10 ，
+.....\rule(0.0+0.0)x-7.73
+.....\glue 7.73 minus 6.94
 .....\TU/lmr/m/n/10 1971
 .....\penalty 10000
-.....\TU/FandolSong-Regular(0)/m/n/10 ：
-.....\rule(0.0+0.0)x-6.97
-.....\glue 6.97 minus 5.0
+.....\TU/YinshuiSong-Regular.ttf(0)/m/n/10 ：
+.....\rule(0.0+0.0)x-7.06
+.....\glue 7.06 minus 5.36
 .....\TU/lmr/m/n/10 17-38.
 .....\penalty 10000
 .....\glue(\parfillskip) 0.0 plus 1.0fil
@@ -2324,7 +2324,7 @@ Completed box being shipped out [1]
 ....\glue 8.0 plus 4.0 minus 2.0
 ....\glue(\parskip) 0.0
 ....\glue(\parskip) 0.0
-....\glue(\baselineskip) 2.57002
+....\glue(\baselineskip) 2.55002
 ....\hbox(7.5+2.49998)x329.44, glue set - 0.61546, shifted 15.56
 .....\hbox(7.5+2.49998)x0.0
 ......\glue 0.0
@@ -2410,14 +2410,14 @@ Completed box being shipped out [1]
 .....\kern -0.0002
 .....\kern 0.0002
 .....\penalty 10000
-.....\TU/FandolSong-Regular(0)/m/n/10 ，
-.....\rule(0.0+0.0)x-6.92
-.....\glue 6.92 minus 5.0
+.....\TU/YinshuiSong-Regular.ttf(0)/m/n/10 ，
+.....\rule(0.0+0.0)x-7.73
+.....\glue 7.73 minus 6.94
 .....\TU/lmr/m/n/10 2022
 .....\penalty 10000
-.....\TU/FandolSong-Regular(0)/m/n/10 ：
-.....\rule(0.0+0.0)x-6.97
-.....\glue 6.97 minus 5.0
+.....\TU/YinshuiSong-Regular.ttf(0)/m/n/10 ：
+.....\rule(0.0+0.0)x-7.06
+.....\glue 7.06 minus 5.36
 .....\TU/lmr/m/n/10 2.
 .....\glue 3.33 plus 1.665 minus 1.11
 .....\glue 1.1 plus 3.30002 minus 0.70007
@@ -2716,23 +2716,23 @@ Completed box being shipped out [1]
 .....\glue 3.33 plus 1.665 minus 1.11
 .....\TU/lmr/m/n/10 Yang
 .....\penalty 10000
-.....\TU/FandolSong-Regular(0)/m/n/10 ，
-.....\rule(0.0+0.0)x-6.92
-.....\glue 6.92 minus 5.0
+.....\TU/YinshuiSong-Regular.ttf(0)/m/n/10 ，
+.....\rule(0.0+0.0)x-7.73
+.....\glue 7.73 minus 6.94
 .....\TU/lmr/m/n/10 Pan
 .....\glue 3.33 plus 1.665 minus 1.11
 .....\TU/lmr/m/n/10 Erting
 .....\penalty 10000
-.....\TU/FandolSong-Regular(0)/m/n/10 ，
-.....\rule(0.0+0.0)x-6.92
-.....\glue 6.92 minus 5.0
+.....\TU/YinshuiSong-Regular.ttf(0)/m/n/10 ，
+.....\rule(0.0+0.0)x-7.73
+.....\glue 7.73 minus 6.94
 .....\TU/lmr/m/n/10 Wang
 .....\glue 3.33 plus 1.665 minus 1.11
 .....\TU/lmr/m/n/10 Xinya
 .....\penalty 10000
-.....\TU/FandolSong-Regular(0)/m/n/10 ，
-.....\rule(0.0+0.0)x-6.92
-.....\glue 6.92 minus 5.0
+.....\TU/YinshuiSong-Regular.ttf(0)/m/n/10 ，
+.....\rule(0.0+0.0)x-7.73
+.....\glue 7.73 minus 6.94
 .....\TU/lmr/m/n/10 et
 .....\kern -0.0002
 .....\kern 0.0002
@@ -2747,9 +2747,9 @@ Completed box being shipped out [1]
 .....\glue 3.33 plus 1.665 minus 1.11
 .....\TU/lmr/m/n/10 fusion
 .....\penalty 10000
-.....\TU/FandolSong-Regular(0)/m/n/10 ：
-.....\rule(0.0+0.0)x-6.97
-.....\glue 6.97 minus 5.0
+.....\TU/YinshuiSong-Regular.ttf(0)/m/n/10 ：
+.....\rule(0.0+0.0)x-7.06
+.....\glue 7.06 minus 5.36
 .....\TU/lmr/m/n/10 a
 .....\glue(\rightskip) 0.0
 ....\penalty 10150
@@ -2783,14 +2783,14 @@ Completed box being shipped out [1]
 .....\kern -0.0002
 .....\kern 0.0002
 .....\penalty 10000
-.....\TU/FandolSong-Regular(0)/m/n/10 ，
-.....\rule(0.0+0.0)x-6.92
-.....\glue 6.92 minus 5.0
+.....\TU/YinshuiSong-Regular.ttf(0)/m/n/10 ，
+.....\rule(0.0+0.0)x-7.73
+.....\glue 7.73 minus 6.94
 .....\TU/lmr/m/n/10 2024
 .....\penalty 10000
-.....\TU/FandolSong-Regular(0)/m/n/10 ：
-.....\rule(0.0+0.0)x-6.97
-.....\glue 6.97 minus 5.0
+.....\TU/YinshuiSong-Regular.ttf(0)/m/n/10 ：
+.....\rule(0.0+0.0)x-7.06
+.....\glue 7.06 minus 5.36
 .....\TU/lmr/m/n/10 4.
 .....\glue 3.33 plus 1.665 minus 1.11
 .....\glue 1.1 plus 3.30002 minus 0.70007

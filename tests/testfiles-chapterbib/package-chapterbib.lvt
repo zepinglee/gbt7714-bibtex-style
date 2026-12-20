@@ -1,5 +1,5 @@
 \input{regression-test.tex}
-\documentclass[UTF8, scheme=plain, fontset=fandol]{ctexrep}
+\documentclass[UTF8, scheme=plain, fontset=yinshui]{ctexrep}
 
 \usepackage{chapterbib}  % The loading order of the two packages is not important.
 \usepackage[sectionbib]{gbt7714}  % Add the `sectionbib` option to natbib

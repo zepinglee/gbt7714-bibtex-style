@@ -1,5 +1,5 @@
 \input{regression-test.tex}
-\documentclass[UTF8, scheme=plain, fontset=fandol]{ctexrep}
+\documentclass[UTF8, scheme=plain, fontset=yinshui]{ctexrep}
 
 \begin{filecontents}[noheader, overwrite]{chapter1.tex}
 \begin{bibunit}[gbt7714-authoryear]

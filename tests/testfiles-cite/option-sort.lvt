@@ -1,5 +1,5 @@
 \input{regression-test.tex}
-\documentclass[UTF8, scheme=plain, fontset=fandol]{ctexart}
+\documentclass[UTF8, scheme=plain, fontset=yinshui]{ctexart}
 
 \usepackage[sort=true]{gbt7714}
 \bibliographystyle{gbt7714-numeric}
